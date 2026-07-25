@@ -1,2 +1,1 @@
-# hd-FA-RPG
-This is the HD version of FARPG game.
+# mainnetRoot2025Development
